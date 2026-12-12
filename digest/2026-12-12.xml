@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>LLM &amp; RL Radar</title>
+    <link>https://arxiv.org</link>
+    <description>arxiv-radar digest for 2026-12-12 (window: 3 days)</description>
+    <lastBuildDate>Sat, 12 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <item>
+    <title>State-Grouped Task Memory and Repeated Reads in LLM Agents for Batch Verification</title>
+    <link>http://arxiv.org/abs/2612.16239v1</link>
+    <guid isPermaLink="true">http://arxiv.org/abs/2612.16239v1</guid>
+    <pubDate>Thu, 10 Dec 2026 07:00:52 +0000</pubDate>
+    <description>&lt;p&gt;When a language-model agent clears recent tool history, it may reread candidate pages it already scanned. We compare checklists with entries in ID order and state counts to checklists with the same facts under state headings. In 96 Claude Haiku 5.5 continuations on 12 synthetic invoice and ticket batches, we scripted shared scan prefixes and cleared history after two or four pages. Grouping reduced mean exact rereads of cleared pages over the next 20 tool calls from 10.21 to 4.73 per run (paired difference -5.48, descriptive 95% interval [-6.85,-4.06]). Almost all of the difference came after the first call. By call 160, 43/48 grouped and 30/48 count-augmented runs had finished cleanly. Most additional completions came from invoice batches.&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>ASSAY: Testing Harness Edits Where the Agent Fails</title>
+    <link>http://arxiv.org/abs/2612.17171v1</link>
+    <guid isPermaLink="true">http://arxiv.org/abs/2612.17171v1</guid>
+    <pubDate>Thu, 10 Dec 2026 17:37:56 +0000</pubDate>
+    <description>&lt;p&gt;Automatic harness evolution improves LLM agents by editing the prompts, tools, memory, and control logic around a frozen model. Each round uses failed trajectories to guide edits and tests whether those edits help, but trajectory outcomes serve neither step well. An outcome does not say where the run went wrong, since it arrives only at the end of the episode; nor does a pass say the edit helped, since a rerun may succeed with the original harness or along a path where the edit never activates. We introduce ASSAY, which treats each candidate edit as a hypothesis about what would happen if the harness intervened at a particular execution state. ASSAY organizes trajectories into a prefix tree to identify states where successful and failed runs diverge. It then branches from the same state and conducts paired counterfactual runs with and without the edit. Finally, a sequential test repeats these paired runs on held-out states unseen during proposal generation and keeps the edit only if it still helps. Across WebShop, ScienceWorld, AppWorld, and GAIA2 with Qwen3.8-27B and DeepSeek V4.1-Flash, ASSAY achieves the highest test score among the evolution methods in all eight settings we evaluate, on average 5.6 points above the strongest baseline under the same rollout budget.&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Let the Weak Judge: Annotation-Free Process Rewards for Multimodal E-commerce Relevance</title>
+    <link>http://arxiv.org/abs/2612.16666v1</link>
+    <guid isPermaLink="true">http://arxiv.org/abs/2612.16666v1</guid>
+    <pubDate>Thu, 10 Dec 2026 12:41:09 +0000</pubDate>
+    <description>&lt;p&gt;Outcome-only reinforcement learning can improve final-label accuracy without making discriminative multimodal reasoning evidence-grounded. In tasks with a small label space, GRPO can exploit lexical shortcuts and fabricate forced associations: rhetorically plausible links that reach a target label without a supporting cross-modal evidence chain. Process reward models (PRMs) address this problem in principle, but usually require costly step-level annotations and can mis-score policy traces outside their training distribution. We propose WISE-GRPO, an annotation-free process reward based on evidence recoverability. At each intermediate step, we mask the policy's upfront answer and ask an independent weak-model committee to continue from the reasoning prefix. The prefix is rewarded only when the evidence it contains lets the committee recover the ground-truth label. An answer-first policy and a think-first evaluator prevent answer leakage, while progressive weights emphasize the integrative decisions near the end of the task template. Across four e-commerce benchmarks and two multimodal backbones, WISE-GRPO achieves the best accuracy among the evaluated methods in all eight settings, improving over outcome-only GRPO by +1.5 to +4.8 accuracy points. Analyses show that the reward tracks evidence rather than surface form and reduces forced-association behavior, without step-level human annotation.&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Enhancing Reinforcement Learning for Autonomous Driving with Outcome-Related Reward Shaping</title>
+    <link>http://arxiv.org/abs/2612.16215v1</link>
+    <guid isPermaLink="true">http://arxiv.org/abs/2612.16215v1</guid>
+    <pubDate>Thu, 10 Dec 2026 06:36:43 +0000</pubDate>
+    <description>&lt;p&gt;Designing effective reward functions for autonomous driving remains a major challenge since high-level human driving concepts are difficult to translate into precise numerical signals. While current approaches attempt to address this using expert-designed rewards or semantic signals from language models, these approximations often fail to align with the actual physical outcomes of the driving task. To address this, we propose a reward shaping method utilizing empirical environment outcomes as the evaluation target. Our approach introduces Outcome-Derived State Evaluation (ODSE), a state evaluator learned from reference trajectories by using trajectory-level terminal outcomes as supervised targets for visited states. By integrating these evaluations through the potential-difference formulation of Potential-Based Reward Shaping (PBRS), we derive a dense shaping signal that improves sample efficiency while deliberately adding an explicitly characterized outcome term to the learning objective. Evaluations on the VLM-RL benchmark show that our method outperforms state-of-the-art reward models, thereby demonstrating that outcome-related signals can successfully enhance training effectiveness and establish a more robust driving strategy across diverse scenarios.&lt;/p&gt;</description>
+  </item>
+  </channel>
+</rss>
